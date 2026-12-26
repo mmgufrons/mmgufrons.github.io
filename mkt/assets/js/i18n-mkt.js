@@ -9,6 +9,7 @@
 (function () {
   'use strict';
   const P = {
+    'Portofolio demo: alamat contoh, tidak bisa dibuka': 'Portfolio demo: sample address, cannot be opened',
     'Dokumen & SOP': 'Documents & SOPs',
     'SOP Prompt AI': 'AI Prompt SOP',
     'SOP Active Blueprint': 'Active Blueprint SOP',

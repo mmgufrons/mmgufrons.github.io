@@ -28,19 +28,19 @@
   "aset_visual": [
     {
       "title": "3. Flyer A4 Siap Cetak",
-      "url": "https://www.canva.com/design/DAHA6KZRWrw/wICDE-i6h9qer1STvunffg/edit?ui=eyJBIjp7fX0",
+      "url": "https://canva.contoh.demo/flyer-a4",
       "icon": "fas fa-image",
       "color": "text-success"
     },
     {
       "title": "4. Template Story (9:16)",
-      "url": "https://www.canva.com/design/DAHISXv_GVY/ZJD8xCLQ7OzNYG_M_qCcDQ/edit",
+      "url": "https://canva.contoh.demo/template-story",
       "icon": "fas fa-mobile-alt",
       "color": "text-primary"
     },
     {
       "title": "5. Materi Presentasi (PLG)",
-      "url": "https://canva.link/g14wran3zh2qdje",
+      "url": "https://canva.contoh.demo/materi-presentasi",
       "icon": "fas fa-chalkboard-teacher",
       "color": "text-warning"
     }
@@ -48,19 +48,19 @@
   "banner": [
     {
       "title": "Banner Ukuran 2x1 M (3 Mode)",
-      "url": "https://www.canva.com/design/DAG4RgxgAG0/Po3Ut0HzDDX8ewtRlExt6A/edit",
+      "url": "https://canva.contoh.demo/spanduk-2x1",
       "icon": "fas fa-scroll",
       "color": "text-danger"
     },
     {
       "title": "Banner Ukuran 3x1 M (Baru)",
-      "url": "https://www.canva.com/design/DAHL8-6jEXs/uUheZwwNLMoxs1zTagMaxA/edit",
+      "url": "https://canva.contoh.demo/spanduk-3x1",
       "icon": "fas fa-scroll",
       "color": "text-danger"
     },
     {
       "title": "X-Banner Custom (3 Mode)",
-      "url": "https://www.canva.com/design/DAGpXqdHpyQ/DPNDK8jrkTrghDTA1M_mfQ/edit",
+      "url": "https://canva.contoh.demo/x-banner",
       "icon": "fas fa-pager",
       "color": "text-danger"
     }

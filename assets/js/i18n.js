@@ -757,7 +757,7 @@
       'desain.ptsma.sma.angka.h': 'SMA-OS dalam angka',
       'desain.ptsma.sma.a1': 'Tugas tim tercatat di SMA-OS (Jan–Agu 2026); 1.660 di antaranya diselesaikan lewat akun saya. Pembaruan mingguan diganti tampilan eksekutif real-time.',
       // ptsma:akhir
-      // Desain 2024 & Kreasi Konten 2018–2021
+      // Desain 2024 & Kreasi Konten 2019–2021
       'desain.p.minitask.desc': 'Dua tugas kelas singkat: SMART goal dan KPI untuk Tim Sales (Performance Management), serta template pesan promosi WhatsApp per segmen pelanggan (CRM).',
       'desain.p.minitask.date': 'Nov 2023',
       'desain.p.minitask.role': 'Strategi Pemasaran & CRM',
@@ -794,7 +794,7 @@
       'desain.kv.12.d': '27 Jun 2019',
       'desain.kv.13.t': 'Pembuatan kompos',
       'desain.kv.13.d': '5 Sep 2021',
-      'desain.p.kreasikonten.date': '2018–2021',
+      'desain.p.kreasikonten.date': '2019–2021',
       'desain.p.kreasikonten.role': 'Videografi & Penyuntingan',
       'desain.p.kreasikonten.client': 'Penyuluhan pertanian & kampus',
       'desain.status.selesai': 'Selesai',
@@ -1801,7 +1801,7 @@
       'desain.ptsma.sma.angka.h': 'SMA-OS in numbers',
       'desain.ptsma.sma.a1': 'Team tasks logged in SMA-OS (Jan–Aug 2026); 1,660 of them completed through my account. Weekly updates were replaced by a real-time executive view.',
       // ptsma:akhir
-      // Design 2024 & Content 2018–2021
+      // Design 2024 & Content 2019–2021
       'desain.p.minitask.desc': 'Two short-class assignments: SMART goals and KPIs for a Sales Team (Performance Management), and WhatsApp promo message templates per customer segment (CRM).',
       'desain.p.minitask.date': 'Nov 2023',
       'desain.p.minitask.role': 'Marketing Strategy & CRM',
@@ -1838,7 +1838,7 @@
       'desain.kv.12.d': '27 Jun 2019',
       'desain.kv.13.t': 'Making compost',
       'desain.kv.13.d': '5 Sep 2021',
-      'desain.p.kreasikonten.date': '2018–2021',
+      'desain.p.kreasikonten.date': '2019–2021',
       'desain.p.kreasikonten.role': 'Videography & Editing',
       'desain.p.kreasikonten.client': 'Agricultural outreach & campus',
       'desain.status.selesai': 'Completed',

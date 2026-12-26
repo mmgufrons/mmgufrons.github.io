@@ -283,15 +283,15 @@
         { id: "am_panduan", label: "2. Panduan Dasar + Monthly Plan", isSub: true, group: "amunisi",
           link: "#", wa_template: "amunisi" },
         { id: "am_flyer", label: "3. Flyer (A4 Siap Cetak)", isSub: true, group: "amunisi",
-          link: "https://www.canva.com/design/DAHA6KZRWrw/wICDE-i6h9qer1STvunffg/edit?ui=eyJBIjp7fX0", wa_template: "amunisi" },
+          link: "https://canva.contoh.demo/flyer-a4", wa_template: "amunisi" },
         { id: "am_story", label: "4. Template Story (9:16)", isSub: true, group: "amunisi",
-          link: "https://www.canva.com/design/DAHISXv_GVY/ZJD8xCLQ7OzNYG_M_qCcDQ/edit", wa_template: "amunisi" },
+          link: "https://canva.contoh.demo/template-story", wa_template: "amunisi" },
         { id: "am_presentasi", label: "5. Materi Presentasi (PLG)", isSub: true, group: "amunisi",
-          link: "https://canva.link/g14wran3zh2qdje", wa_template: "amunisi" },
+          link: "https://canva.contoh.demo/materi-presentasi", wa_template: "amunisi" },
         { id: "am_sop", label: "6. SOP Juklak Sosmed", isSub: true, group: "amunisi",
           link: "#", wa_template: "amunisi" },
         { id: "am_banner", label: "7. Penawaran Banner / X-Banner", isSub: true, group: "amunisi",
-          link: "https://www.canva.com/design/DAGpXqdHpyQ/DPNDK8jrkTrghDTA1M_mfQ/edit", wa_template: "amunisi" },
+          link: "https://canva.contoh.demo/x-banner", wa_template: "amunisi" },
 
         // ── FASE FINAL ──
         { id: "plan", label: "9. Monthly Strategy Plan (dalam Panduan Dasar)",
@@ -711,7 +711,8 @@ window.copyMergeWA = function() {
                 const parallelBadge = step.parallel ? '<span class="badge-parallel ms-1">Paralel</span>' : '';
                 const indentClass = step.isSub ? 'ms-3 border-start border-2 border-primary border-opacity-25 ps-2' : '';
                 
-                const linkBtn = step.link ? `<a href="${step.link}" target="_blank" class="btn-link-resource" title="Buka Dokumen/Link"><i class="fas fa-external-link-alt"></i></a>` : '';
+                const tautanContoh = step.link === '#' || /\.contoh\.demo/.test(step.link || '');
+                const linkBtn = tautanContoh ? '<span class="text-secondary small ms-1" role="img" aria-label="Portofolio demo: alamat contoh, tidak bisa dibuka" title="Portofolio demo: alamat contoh, tidak bisa dibuka"><i class="fas fa-link-slash" aria-hidden="true"></i></span>' : step.link ? `<a href="${step.link}" target="_blank" class="btn-link-resource" title="Buka Dokumen/Link" rel="noopener"><i class="fas fa-external-link-alt"></i></a>` : '';
                 
                 let textWA = '';
                 if (step.wa) {
@@ -1036,6 +1037,6 @@ window.copyMergeWA = function() {
     }
 </script>
 <script src="../../assets/js/i18n.js"></script>
-<script src="../assets/js/i18n-mkt.js?v=3"></script>
+<script src="../assets/js/i18n-mkt.js?v=4"></script>
 </body>
 </html>
