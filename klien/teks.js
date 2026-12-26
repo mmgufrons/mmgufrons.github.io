@@ -4,7 +4,7 @@
   var EN = {
     'klien.judul': 'Which problem is holding your business back? | Maulana Gufron',
     'klien.lewati': 'Skip to the list of problems',
-    'klien.nav.porto': 'Portfolio',
+    'klien.chip': 'For Business Owners',
     'klien.h1': 'Which problem is holding your business back?',
     'klien.lead': 'Pick the one closest to yours. Inside: what I do about it, what came of it for another business, and a WhatsApp message ready to send.',
     'klien.kerja': 'What I do',
@@ -68,7 +68,16 @@
     'klien.siapa.k': 'Maulana Gufron. Working on brand identity and promotion since 2018, then two years at PT Solusi Mitra Aplikasi, most recently as Marketing & Business Coordinator. Strategy, design, and websites are done by the same person, so nothing gets lost in between.',
     'klien.siapa.t': 'See the full portfolio',
     'klien.siapa.hr': 'Hiring? The full portfolio lists roles, scope, and evidence.',
-    'klien.kaki': '© 2026 Maulana Gufron',
+
+    'klien.layanan': 'Services and starting prices',
+    'klien.layanan.k': 'everything on the card is included',
+    'klien.layanan.c': 'Need more, such as an admin panel, online payment, or packaging design? The cost is written in the proposal before any work starts.',
+    'klien.mulai': 'from',
+    'klien.jasa.wa': 'Ask about this service',
+
+    'klien.kaki.hub': 'Portfolio Hub',
+    'klien.kaki.growth': 'Growth Marketing & Case Studies',
+    'klien.kaki.desain': 'Design & Web Gallery',
   };
   var E = window.PORTO_I18N_EXTRA = window.PORTO_I18N_EXTRA || {};
   E.en = Object.assign(E.en || {}, EN);

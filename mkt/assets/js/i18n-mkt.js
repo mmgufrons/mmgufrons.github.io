@@ -28,7 +28,7 @@
     'SOP Update Prompt AI Internal': 'Internal AI Prompt Update SOP',
     'SOP Pembuatan Active Blueprint': 'Active Blueprint Creation SOP',
     'Penanganan Komplain & Klaim': 'Complaint & Claim Handling',
-    'SOP Akuisisi & Aktivasi EDC KB': 'KB EDC Acquisition & Activation SOP',
+    'SOP Akuisisi & Aktivasi EDC Bank Mitra': 'Partner Bank EDC Acquisition & Activation SOP',
     'Alur Proses Aktivasi QRIS SoundBox': 'QRIS SoundBox Activation Flow',
     'Simbiosis Mutualisme Area Terpusat': 'Mutually Beneficial Area Hub',
     'Pilar Akselerasi Bisnis SIMASRIM': 'SIMASRIM Business Acceleration Pillars',
