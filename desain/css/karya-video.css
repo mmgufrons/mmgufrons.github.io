@@ -1,0 +1,60 @@
+/* Kartu video halaman karya (Kreasi Konten). Dimuat juga oleh galeri desain/index.html,
+   karena halaman detail bisa dibuka di dalam galeri tanpa pindah halaman. */
+.kv{
+  --kv-teks:#18181b; --kv-redup:#52525b; --kv-garis:#e4e4e7;
+  --kv-cepat:120ms; --kv-normal:200ms; --kv-sedang:320ms;
+  --kv-keluar:cubic-bezier(0.16,1,0.3,1);
+  color:var(--kv-teks); font-family:Poppins,sans-serif;
+}
+.kv-pengantar{color:var(--kv-redup);font-size:1rem;line-height:1.7;max-width:720px;margin:0 0 32px;text-wrap:pretty;}
+.kv-subjudul{color:var(--kv-teks);font-size:1.25rem;font-weight:700;line-height:1.4;margin:0 0 16px;text-wrap:balance;}
+.kv-grid{display:grid;gap:24px 16px;margin:0 0 48px;padding:0;list-style:none;}
+.kv-grid--utama{grid-template-columns:minmax(0,1fr);}
+.kv-grid--lain{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:0;}
+@media (min-width:768px){
+  .kv-grid{gap:32px 24px;}
+  .kv-grid--utama{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media (min-width:992px){
+  .kv-grid--lain{grid-template-columns:repeat(4,minmax(0,1fr));}
+}
+
+.kv-kartu{display:block;color:inherit;text-decoration:none;}
+a.kv-kartu{transition:transform var(--kv-cepat) var(--kv-keluar);}
+a.kv-kartu:active{transform:scale(0.98);}
+a.kv-kartu:focus-visible{outline:3px solid #1d4ed8;outline-offset:4px;border-radius:12px;}
+
+.kv-bingkai{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:var(--kv-garis);}
+.kv-bingkai img{display:block;width:100%;height:100%;object-fit:cover;transition:transform var(--kv-sedang) var(--kv-keluar);}
+
+.kv-putar{
+  position:absolute;top:50%;left:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;color:#fff;background:rgba(9,9,11,0.76);
+  box-shadow:0 0 0 1px rgba(255,255,255,0.28);transition:transform var(--kv-normal) var(--kv-keluar);
+}
+.kv-putar svg{display:block;width:24px;height:24px;transform:translateX(2px);} /* segitiga: tengah optis */
+.kv-grid--lain .kv-putar{width:48px;height:48px;margin:-24px 0 0 -24px;}
+.kv-grid--lain .kv-putar svg{width:16px;height:16px;transform:translateX(1px);}
+
+.kv-tanda{
+  position:absolute;right:8px;bottom:8px;padding:4px 8px;border-radius:4px;color:#fff;background:rgba(9,9,11,0.84);
+  font-size:0.75rem;font-weight:600;line-height:1.3;font-variant-numeric:tabular-nums;
+}
+.kv-nama{display:block;margin-top:8px;font-size:1rem;font-weight:600;line-height:1.4;text-wrap:balance;}
+.kv-ket{display:block;margin-top:4px;color:var(--kv-redup);font-size:0.875rem;line-height:1.5;font-variant-numeric:tabular-nums;}
+.kv-grid--lain .kv-nama{font-size:0.875rem;}
+.kv-grid--lain .kv-ket{font-size:0.8125rem;}
+.kv-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+
+@media (hover:hover) and (pointer:fine){
+  a.kv-kartu:hover{color:inherit;text-decoration:none;}
+  a.kv-kartu:hover .kv-nama{text-decoration:underline;text-underline-offset:4px;}
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  a.kv-kartu:hover .kv-putar{transform:scale(1.08);}
+  a.kv-kartu:hover .kv-bingkai img{transform:scale(1.04);}
+}
+@media (prefers-reduced-motion:reduce){
+  a.kv-kartu,.kv-bingkai img,.kv-putar{transition:none;}
+  a.kv-kartu:active{transform:none;}
+}
