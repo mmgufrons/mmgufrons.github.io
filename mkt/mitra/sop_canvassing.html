@@ -60,13 +60,13 @@
 html[lang="en"] .catatan-bahasa{display:block;}
 .pitch-bahasa{position:relative;z-index:1051;margin-top: 64px;}
 </style>
-<link rel="stylesheet" href="../assets/css/mkt-sidebar.css?v=20261125b">
+<link rel="stylesheet" href="../assets/css/mkt-sidebar.css?v=20261226a">
 </head>
 <body>
 
 
 <div id="sidebar" class="sidebar"></div>
-<script src="../assets/js/mkt-sidebar.js?v=20261125a"></script>
+<script src="../assets/js/mkt-sidebar.js?v=20261226a"></script>
 <!-- Mobile Navbar -->
 <div class="mobile-navbar">
     <div style="font-weight:800;font-size:1.25rem;letter-spacing:-0.025em;color:#7335B7;">SIMASRIM<span style="color:#F3700D;">.</span></div>
@@ -93,10 +93,6 @@ html[lang="en"] .catatan-bahasa{display:block;}
         }
     }
 
-    function toggleSidebar() {
-        document.getElementById('sidebar').classList.toggle('show');
-        document.getElementById('sidebarOverlay').classList.toggle('show');
-    }
 </script>
 
 <style>
@@ -209,7 +205,7 @@ html[lang="en"] .catatan-bahasa{display:block;}
                     <h6 class="fw-bold mb-1">Saring Respon → Prioritaskan yang "Hangat"</h6>
                     <p class="text-muted small mb-2">Pantau respon blast WA. Kelompokkan: <b>sudah balas positif/nanya lanjut</b> (prioritas visit tinggi), <b>read tapi tidak balas</b> (visit dengan pembuka soft), <b>belum terkirim/nomor mati</b> (skip, cari data pengganti).</p>
                     <div style="background:#f8f9fa;border-radius:10px;padding:12px 14px;font-size:0.82rem;border-left:3px solid #ffc107;">
-                        <b>🔑 Aturan Emas:</b> Kalau data blast dari tim data/Raka sudah ada dan mayoritas koperasi/badan usaha sudah kenal SIMASRIM (dari campaign sebelumnya), Mitra Area boleh langsung datangi tanpa nunggu blast ulang.
+                        <b>🔑 Aturan Emas:</b> Kalau data blast dari tim data sudah ada dan mayoritas koperasi/badan usaha sudah kenal SIMASRIM (dari campaign sebelumnya), Mitra Area boleh langsung datangi tanpa nunggu blast ulang.
                     </div>
                 </div>
             </div>
@@ -540,9 +536,7 @@ document.getElementById('btn-export-word')?.addEventListener('click', () => {
         <h1>SOP Canvassing Mitra Area</h1>
         <h2>Alur Kerja</h2>${alurHtml}
         <h2>Script Canvassing — Kunjungan Langsung</h2>${scriptHtml}
-        <script src="../../assets/js/i18n.js"></script>
-<script src="../assets/js/i18n-mkt.js?v=4"></script>
-</body></html>`;
+        </body></html>`;
     const blob = new Blob(['﻿', preHtml], { type: 'application/msword' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -684,5 +678,7 @@ function copyPrompt(id, btn) {
         });
     }
 </script>
+<script src="../../assets/js/i18n.js"></script>
+<script src="../assets/js/i18n-mkt.js?v=4"></script>
 </body>
 </html>

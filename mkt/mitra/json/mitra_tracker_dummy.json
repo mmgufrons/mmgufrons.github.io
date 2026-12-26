@@ -1,34 +1,36 @@
 {
   "demo_t_1": {
-    "name": "Area Demo Selatan",
-    "notes": "Sudah presentasi & onboarding, tinggal finalisasi materi campaign.",
-    "assets": [],
+    "name": { "id": "Area Demo Selatan", "en": "South Demo Area" },
+    "notes": { "id": "Legal dan akun beres. Tinggal melengkapi materi marketing.", "en": "Legal and accounts are done. Marketing materials still to be completed." },
+    "assets": [
+      { "name": { "id": "Surat penunjukan area (contoh)", "en": "Area appointment letter (sample)" }, "url": "https://dokumen.contoh.demo/surat-penunjukan" },
+      { "name": { "id": "Rencana bulan pertama (contoh)", "en": "First-month plan (sample)" }, "url": "https://dokumen.contoh.demo/rencana-bulan-1" }
+    ],
     "progress": {
-      "present": true, "grup": true, "nda": true, "penunjukan": true, "adendum": true,
-      "akun": true, "looker": true, "am_brand": true, "am_area": true, "am_panduan": true,
-      "am_flyer": false, "am_story": false, "am_presentasi": false, "am_sop": false, "am_banner": false,
-      "plan": false, "jalan": false
+      "present": true, "grup": true,
+      "legal_draft": true, "legal_review": true, "nda": true, "penunjukan": true, "adendum": true,
+      "akun_minta_data": true, "akun": true, "looker": true,
+      "am_brand": true, "am_area": true, "am_panduan": true
     }
   },
   "demo_t_2": {
-    "name": "Area Demo Utara",
-    "notes": "Baru tahap presentasi awal & pembuatan grup WA.",
+    "name": { "id": "Area Demo Utara", "en": "North Demo Area" },
+    "notes": { "id": "Sudah presentasi dan punya grup WA. Menunggu draft dokumen legal.", "en": "Pitched and has a WhatsApp group. Waiting for the legal drafts." },
     "assets": [],
-    "progress": {
-      "present": true, "grup": true, "nda": false, "penunjukan": false, "adendum": false,
-      "akun": false, "looker": false, "am_brand": false, "am_area": false, "am_panduan": false,
-      "am_flyer": false, "am_story": false, "am_presentasi": false, "am_sop": false, "am_banner": false,
-      "plan": false, "jalan": false
-    }
+    "progress": { "present": true, "grup": true }
   },
   "demo_t_3": {
-    "name": "Area Demo Timur",
-    "notes": "Sudah operasional penuh — jadi contoh mitra paling matang.",
-    "assets": [],
+    "name": { "id": "Area Demo Timur", "en": "East Demo Area" },
+    "notes": { "id": "Beroperasi penuh. Jadi contoh untuk area lain.", "en": "Fully operational. Serves as the example for other areas." },
+    "assets": [
+      { "name": { "id": "Berkas legal lengkap (contoh)", "en": "Complete legal file (sample)" }, "url": "https://dokumen.contoh.demo/legal-timur" }
+    ],
     "progress": {
-      "present": true, "grup": true, "nda": true, "penunjukan": true, "adendum": true,
-      "akun": true, "looker": true, "am_brand": true, "am_area": true, "am_panduan": true,
-      "am_flyer": true, "am_story": true, "am_presentasi": true, "am_sop": true, "am_banner": true,
+      "present": true, "grup": true,
+      "legal_draft": true, "legal_review": true, "nda": true, "penunjukan": true, "adendum": true,
+      "akun_minta_data": true, "akun": true, "looker": true,
+      "am_brand": true, "am_area": true, "am_panduan": true, "am_flyer": true,
+      "am_story": true, "am_presentasi": true, "am_sop": true, "am_banner": true,
       "plan": true, "jalan": true
     }
   }

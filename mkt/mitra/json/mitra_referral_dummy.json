@@ -1,0 +1,6 @@
+[
+  { "name": { "id": "Area Selatan", "en": "South Area" }, "url": "https://daftar.contoh.demo/area-selatan", "status": "active" },
+  { "name": { "id": "Area Utara", "en": "North Area" }, "url": "https://daftar.contoh.demo/area-utara", "status": "active" },
+  { "name": { "id": "Area Timur", "en": "East Area" }, "url": "https://daftar.contoh.demo/area-timur", "status": "active" },
+  { "name": { "id": "Area Barat", "en": "West Area" }, "url": "https://daftar.contoh.demo/area-barat", "status": "inactive" }
+]

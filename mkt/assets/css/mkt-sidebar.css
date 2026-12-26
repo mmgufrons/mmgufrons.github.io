@@ -13,7 +13,7 @@
 
 /* Kepala: ID/EN → logo (terbesar) → keterangan kecil kapital */
 #sidebar .sb-kepala{padding:24px 32px 16px;}
-#sidebar .sb-lang{display:flex;justify-content:flex-start;margin-bottom:16px;}
+#sidebar .sb-lang{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:16px;}
 #sidebar .sb-logo{display:block;text-decoration:none;}
 #sidebar .sidebar-merek{font-size:1.5rem;font-weight:800;color:#fff;letter-spacing:0.02em;}
 #sidebar .sidebar-merek .titik{color:var(--sb-oranye);}
@@ -21,11 +21,14 @@
 
 /* Pengalih bahasa */
 #sidebar .lang-switch{display:inline-flex;align-items:center;gap:4px;padding:4px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:12px;}
-#sidebar .lang-btn{min-width:44px;min-height:36px;padding:0 12px;border:0;background:transparent;color:rgba(255,255,255,0.78);font-size:0.75rem;font-weight:700;letter-spacing:0.08em;border-radius:8px;cursor:pointer;position:relative;transition:background-color 200ms ease,color 200ms ease,transform 120ms cubic-bezier(0.16,1,0.3,1);}
-#sidebar .lang-btn::after{content:"";position:absolute;inset:-4px 0;}
+#sidebar .lang-btn{min-width:44px;min-height:44px;padding:0 12px;border:0;background:transparent;color:rgba(255,255,255,0.78);font-size:0.75rem;font-weight:700;letter-spacing:0.08em;border-radius:8px;cursor:pointer;position:relative;transition:background-color 200ms ease,color 200ms ease,transform 120ms cubic-bezier(0.16,1,0.3,1);}
 #sidebar .lang-btn:active{transform:scale(0.97);}
 #sidebar .lang-btn.active{background:rgba(255,255,255,0.16);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,0.08);}
 #sidebar .lang-sep{display:none;}
+
+/* Tombol tutup: hanya di HP dan tablet, tempat menu berupa laci */
+#sidebar .sb-tutup{display:none;width:44px;height:44px;margin-right:-8px;border:0;border-radius:12px;background:rgba(255,255,255,0.08);color:#fff;font-size:1rem;cursor:pointer;transition:background-color 200ms ease,transform 120ms cubic-bezier(0.16,1,0.3,1);}
+#sidebar .sb-tutup:active{transform:scale(0.97);}
 
 /* Isi menu */
 #sidebar .sb-isi{flex:1 0 auto;}
@@ -47,15 +50,18 @@
 @media (max-width:991.98px){
   /* Tertutup: tanpa bayangan (dulu bocor sebagai pita abu di tepi kiri) dan tak bisa difokus */
   #sidebar{transform:translateX(-100%);box-shadow:none;visibility:hidden;transition:transform 450ms cubic-bezier(0.16,1,0.3,1),visibility 450ms;}
+  #sidebar .sb-tutup{display:inline-flex;align-items:center;justify-content:center;}
+  #sidebar .sb-kepala{padding:16px 16px 16px 24px;}
   #sidebar.show{transform:translateX(0);box-shadow:4px 0 24px rgba(0,0,0,0.2);visibility:visible;}
 }
 
 @media (hover:hover) and (pointer:fine){
   #sidebar .nav-item-link:not(.active):hover{color:#fff;background:rgba(255,255,255,0.08);}
   #sidebar .nav-item-link.btn-bottom-porto:hover{background:rgba(126,224,193,0.16);color:#a7f3d0;}
+  #sidebar .sb-tutup:hover{background:rgba(255,255,255,0.16);}
   #sidebar .lang-btn:not(.active):hover{color:#fff;background:rgba(255,255,255,0.06);}
 }
 @media (prefers-reduced-motion:reduce){
   #sidebar,#sidebar *,.sidebar-overlay{transition-duration:1ms !important;}
-  #sidebar .nav-item-link:active,#sidebar .lang-btn:active{transform:none;}
+  #sidebar .nav-item-link:active,#sidebar .lang-btn:active,#sidebar .sb-tutup:active{transform:none;}
 }

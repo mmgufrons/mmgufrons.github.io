@@ -7,8 +7,8 @@
         "brand": "Wahana",
         "area": "Bogor",
         "alamat": "Jl. Raya Tajur No. 5",
-        "pic_campaign": "Dinda",
-        "pic_garap": "Winda",
+        "pic_campaign": "Sari",
+        "pic_garap": "Nadia",
         "tahap": "PESAN 1",
         "tanggal_kirim": [
           "14/07/2026"
@@ -26,8 +26,8 @@
         "brand": "Koperasi",
         "area": "Bogor",
         "alamat": "Jl. Sudirman No. 12",
-        "pic_campaign": "Dinda",
-        "pic_garap": "Raka",
+        "pic_campaign": "Sari",
+        "pic_garap": "Bima",
         "tahap": "PESAN 2",
         "tanggal_kirim": [
           "10/07/2026",
@@ -46,8 +46,8 @@
         "brand": "Wahana",
         "area": "Bogor",
         "alamat": "Jl. Pahlawan No. 7",
-        "pic_campaign": "Dinda",
-        "pic_garap": "Winda",
+        "pic_campaign": "Sari",
+        "pic_garap": "Nadia",
         "tahap": "PESAN 1",
         "tanggal_kirim": [
           "14/07/2026"
@@ -102,7 +102,7 @@
         "area": "Depok",
         "alamat": "Jl. Beji No. 22",
         "pic_campaign": "Ratna",
-        "pic_garap": "Raka",
+        "pic_garap": "Bima",
         "tahap": "FOLLOW UP",
         "tanggal_kirim": [
           "12/07/2026",
@@ -121,7 +121,7 @@
         "brand": "Wahana",
         "area": "Bekasi",
         "alamat": "Jl. Ahmad Yani No. 11",
-        "pic_campaign": "Dinda",
+        "pic_campaign": "Sari",
         "pic_garap": "Rina",
         "tahap": "PESAN 1",
         "tanggal_kirim": [
@@ -238,7 +238,7 @@
         "brand": "Wahana",
         "area": "Bandung",
         "alamat": "Jl. Braga No. 20",
-        "pic_campaign": "Dinda",
+        "pic_campaign": "Sari",
         "pic_garap": "Layla",
         "tahap": "PESAN 1",
         "tanggal_kirim": [
@@ -257,7 +257,7 @@
         "brand": "Koperasi",
         "area": "Bandung",
         "alamat": "Jl. Asia Afrika No. 55",
-        "pic_campaign": "Dinda",
+        "pic_campaign": "Sari",
         "pic_garap": "Layla",
         "tahap": "PESAN 1",
         "tanggal_kirim": [
@@ -352,7 +352,7 @@
         "brand": "Koperasi",
         "area": "Bali",
         "alamat": "Jl. Legian No. 88",
-        "pic_campaign": "Dinda",
+        "pic_campaign": "Sari",
         "pic_garap": "Layla",
         "tahap": "PESAN 1",
         "tanggal_kirim": [
@@ -371,7 +371,7 @@
         "brand": "Wahana",
         "area": "Bali",
         "alamat": "Jl. Seminyak No. 12",
-        "pic_campaign": "Dinda",
+        "pic_campaign": "Sari",
         "pic_garap": "Layla",
         "tahap": "CLOSING",
         "tanggal_kirim": [
@@ -433,8 +433,8 @@
         "brand": "Wahana",
         "area": "Bogor",
         "alamat": "Jl. Pajajaran No. 8",
-        "pic_campaign": "Dinda",
-        "pic_garap": "Winda",
+        "pic_campaign": "Sari",
+        "pic_garap": "Nadia",
         "tahap": "PESAN 1",
         "tanggal_kirim": [
           "15/07/2026"
@@ -453,7 +453,7 @@
         "area": "Depok",
         "alamat": "Jl. Raya Sawangan No. 3",
         "pic_campaign": "Ratna",
-        "pic_garap": "Raka",
+        "pic_garap": "Bima",
         "tahap": "",
         "tanggal_kirim": [],
         "respon": "",
@@ -510,7 +510,7 @@
         "brand": "Wahana",
         "area": "Bandung",
         "alamat": "Jl. Dago No. 5",
-        "pic_campaign": "Dinda",
+        "pic_campaign": "Sari",
         "pic_garap": "Layla",
         "tahap": "PESAN 1",
         "tanggal_kirim": [

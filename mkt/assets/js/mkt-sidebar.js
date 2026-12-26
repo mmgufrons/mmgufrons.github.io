@@ -15,7 +15,7 @@
     { label: '7 Modul Portofolio', key: 'adm.nav.modules', item: [
       ['admin_panel.html', 'fa-cogs', '1. Admin Panel', 'adm.nav.m1'],
       ['partner/b2b.html', 'fa-handshake', '2. Partner B2B', 'adm.nav.m2'],
-      ['mitra/tracker.html', 'fa-route', '3. Mitra Tracker', 'adm.nav.m3'],
+      ['mitra/index.html', 'fa-route', '3. Mitra Tracker', 'adm.nav.m3'],
       ['campaign/campaign-tracker/index.html', 'fa-bullhorn', '4. Campaign Tracker', 'adm.nav.m4'],
       ['data/ppob/index.html', 'fa-bolt', '5. PPOB Dashboard', 'adm.nav.m5'],
       ['data/mp-report/index.html', 'fa-store', '6. MP Report', 'adm.nav.m6'],
@@ -45,7 +45,8 @@
     '<button type="button" class="lang-btn" data-lang-btn="id" onclick="setLanguage(\'id\')">ID</button>' +
     '<span class="lang-sep" aria-hidden="true">|</span>' +
     '<button type="button" class="lang-btn" data-lang-btn="en" onclick="setLanguage(\'en\')">EN</button>' +
-    '</div></div>' +
+    '</div>' +
+    '<button type="button" class="sb-tutup" aria-label="Tutup menu / Close menu"><i class="fas fa-times" aria-hidden="true"></i></button></div>' +
     '<a href="' + root + 'index.html" class="sb-logo"><span class="sidebar-merek">MKT<span class="titik">.</span>OS</span></a>' +
     '<p class="sb-tagline" data-i18n="mkt.sub.demo.badge">Portofolio Demo</p></div>' +
     '<nav class="sb-isi" aria-label="Menu MKT">';
@@ -68,5 +69,33 @@
     '<span data-i18n="common.back.hub">Portofolio Utama</span></a>';
 
   var el = document.getElementById('sidebar');
-  if (el) el.innerHTML = h;
+  if (!el) return;
+  el.innerHTML = h;
+
+  /* Buka-tutup di HP dan tablet. Tertutup lewat: tombol tutup, Esc, ketuk di luar, memilih menu. */
+  var terakhir = null;
+  function atur(buka) {
+    var tirai = document.getElementById('sidebarOverlay');
+    var tombol = document.querySelector('.btn-menu');
+    if (buka) terakhir = document.activeElement;
+    el.classList.toggle('show', buka);
+    if (tirai) tirai.classList.toggle('show', buka);
+    if (tombol) tombol.setAttribute('aria-expanded', String(buka));
+    if (buka) el.querySelector('.sb-tutup').focus({ preventScroll: true });
+    else if (terakhir && terakhir.focus) terakhir.focus({ preventScroll: true });
+  }
+  window.toggleSidebar = function () { atur(!el.classList.contains('show')); };
+  el.addEventListener('click', function (e) {
+    if (e.target.closest('.sb-tutup, a[href]') && el.classList.contains('show')) atur(false);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && el.classList.contains('show')) atur(false);
+  });
+  document.addEventListener('DOMContentLoaded', function () {
+    var tombol = document.querySelector('.btn-menu');
+    if (!tombol) return;
+    tombol.setAttribute('aria-label', 'Menu');
+    tombol.setAttribute('aria-controls', 'sidebar');
+    tombol.setAttribute('aria-expanded', 'false');
+  });
 })();
